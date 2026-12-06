@@ -43,7 +43,7 @@ This project is indexed by GitNexus as **web-profile-deploy** (23 symbols, 19 re
 | Purpose | Public personal web profile and FIRDAUS BUILDS project landing pages |
 | Stack | Static HTML5, CSS3, vanilla JavaScript, GitHub Pages |
 | Active branch | `fix/resume-story-lens` |
-| Public URL | `https://fdfrontdev.github.io/web-profile-deploy/` |
+| Public URL | `https://fdfrontdev.github.io/profile/` |
 | Vault path | `1 Projects/Personal/Web Profile/` |
 
 ## Architecture

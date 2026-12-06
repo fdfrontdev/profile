@@ -71,7 +71,7 @@ Static source
   └── repository docs  README, AGENTS, CLAUDE, task evidence
 
 Public delivery
-  └── GitHub Pages at fdfrontdev.github.io/web-profile-deploy
+  └── GitHub Pages at fdfrontdev.github.io/profile
 ```
 
 There is no framework, build server, API, database, or runtime service. The HTML documents are the application. The browser is the integration environment. GitHub Pages is the deployment boundary.
