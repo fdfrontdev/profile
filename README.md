@@ -39,7 +39,10 @@ This is a static site. Deploy anywhere that serves HTML:
 - `resume-ats.html` — one-column ATS source
 - `Mohamad_Firdaus_Resume_2026.pdf` — designed PDF
 - `Mohamad_Firdaus_Resume_ATS_2026.pdf` — ATS-friendly PDF
-- `Mohamad_Firdaus_Resume_2026.docx` — ATS-aligned Word document
+- `Mohamad_Firdaus_Resume_2026.docx` — designed Word document
+- `Mohamad_Firdaus_Resume_ATS_2026.docx` — ATS-aligned Word document
+- `assets/whatsapp-avatar-firdaus-builds.png` — WhatsApp Business avatar draft
+- `assets/whatsapp-avatar-firdaus-builds.svg` — editable avatar source
 
 ## Design
 

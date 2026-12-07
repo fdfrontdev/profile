@@ -68,11 +68,11 @@ function role(title, period, company, items) {
 
 const children = [
   new Paragraph({ children: [new TextRun({ text: 'Mohamad Firdaus', font: 'Arial', bold: true, size: 36, color: '111827' })], spacing: { after: 25 } }),
-  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Manufacturing Systems | C#/.NET, Python, Full-Stack', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
-  new Paragraph({ children: [new TextRun({ text: 'Balik Pulau, Penang · 014-3043514 · fdfrontdev@gmail.com · linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 · github.com/fdfrontdev · fdfrontdev.github.io/web-profile-deploy', font: 'Arial', color: GRAY, size: 15 })], spacing: { after: 100 } }),
+  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Business Systems | C#/.NET, TypeScript, Python', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
+  new Paragraph({ children: [new TextRun({ text: 'Balik Pulau, Penang · 014-3043514 · fdfrontdev@gmail.com · linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 · github.com/fdfrontdev · fdfrontdev.github.io/profile/', font: 'Arial', color: GRAY, size: 15 })], spacing: { after: 100 } }),
 
   section('Professional Summary'),
-  textParagraph('Senior software engineer with 15+ years across enterprise systems, ERP/MES, e-commerce, education and workflow automation. Architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement. Strongest evidence is end-to-end delivery across requirements, architecture, C#/.NET foundations, Nuxt/Vue/TypeScript, Python, SQL, testing and supportability.'),
+  textParagraph('Senior software engineer who builds reliable systems around real business operations. Architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement. Delivers end to end across requirements, architecture, C#/.NET, Nuxt/Vue/TypeScript, Python, SQL, testing and supportability.'),
 
   section('Core Skills'),
   textParagraph('Enterprise: ERP architecture · MES / Industry 4.0 · workflow design · system integration · requirements · technical leadership'),
@@ -80,7 +80,7 @@ const children = [
   textParagraph('Data and web: SQL Server · MariaDB/MySQL · PostgreSQL · SQLite · Nuxt 3 · Vue 3 · Vuetify · Prisma · Pandas · Scikit-Learn · ChromaDB'),
 
   section('Professional Experience'),
-  ...role('Senior Software Engineer / Head of Software', '2024–Aug 2026', 'GlobalIoT Sdn Bhd', [
+  ...role('Senior Software Engineer / Head of Software', '2024–Present', 'GlobalIoT Sdn Bhd', [
     'Architected and built the core ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.',
     'Designed the system around operational continuity, data integrity and support after release.',
     'Led engineers and established code review, CI/CD, development standards, QA, support and mentoring practices.',
@@ -130,5 +130,5 @@ Packer.toBuffer(document).then((buffer) => {
     path.join(root, 'Mohamad_Firdaus_Resume_ATS_2026.docx'),
   ];
   outputs.forEach((output) => fs.writeFileSync(output, buffer));
-  console.log(`Wrote ${outputs.length} DOCX files (${buffer.length} bytes each)`);
+  process.stdout.write(`Wrote ${outputs.length} DOCX files (${buffer.length} bytes each)\n`);
 });
