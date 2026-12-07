@@ -43,6 +43,8 @@ This is a static site. Deploy anywhere that serves HTML:
 - `Mohamad_Firdaus_Resume_ATS_2026.docx` — ATS-aligned Word document
 - `assets/whatsapp-avatar-firdaus-builds.png` — WhatsApp Business avatar draft
 - `assets/whatsapp-avatar-firdaus-builds.svg` — editable avatar source
+- `assets/firdausbuilds-whatsapp-cover-v3.png` — current profile-aligned WhatsApp cover draft
+- `assets/firdausbuilds-whatsapp-cover-v3.svg` — editable WhatsApp cover source
 
 ## Design
 
