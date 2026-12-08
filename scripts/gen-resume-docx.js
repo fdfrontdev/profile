@@ -1,4 +1,4 @@
-// Generate the ATS-aligned resume DOCX from the same content contract as resume-ats.html.
+// Generate ATS resume DOCX files from the verified resume content contract.
 // Run from the repository root: node scripts/gen-resume-docx.js
 const fs = require('fs');
 const path = require('path');
@@ -7,16 +7,15 @@ const {
   Packer,
   Paragraph,
   TextRun,
-  HeadingLevel,
-  AlignmentType,
   BorderStyle,
   LevelFormat,
+  AlignmentType,
 } = require('docx');
 
 const GREEN = '166534';
 const GRAY = '4B5563';
 
-const bullets = {
+const numbering = {
   config: [{
     reference: 'resume-bullets',
     levels: [{
@@ -29,7 +28,7 @@ const bullets = {
   }],
 };
 
-function textParagraph(text, options = {}) {
+function paragraph(text, options = {}) {
   return new Paragraph({
     children: [new TextRun({ text, font: 'Arial', size: 18, ...options })],
     spacing: { after: 60 },
@@ -68,19 +67,19 @@ function role(title, period, company, items) {
 
 const children = [
   new Paragraph({ children: [new TextRun({ text: 'Mohamad Firdaus', font: 'Arial', bold: true, size: 36, color: '111827' })], spacing: { after: 25 } }),
-  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Manufacturing Systems | C#/.NET, Python, Full-Stack', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
-  new Paragraph({ children: [new TextRun({ text: 'Balik Pulau, Penang · 014-3043514 · fdfrontdev@gmail.com · linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 · github.com/fdfrontdev · fdfrontdev.github.io/web-profile-deploy', font: 'Arial', color: GRAY, size: 15 })], spacing: { after: 100 } }),
+  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Business Systems | C#/.NET, TypeScript, Python', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
+  new Paragraph({ children: [new TextRun({ text: 'Balik Pulau, Penang · 014-3043514 · fdfrontdev@gmail.com · linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 · github.com/fdfrontdev · fdfrontdev.github.io/profile/', font: 'Arial', color: GRAY, size: 15 })], spacing: { after: 100 } }),
 
   section('Professional Summary'),
-  textParagraph('Senior software engineer with 15+ years across enterprise systems, ERP/MES, e-commerce, education and workflow automation. Architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement. Strongest evidence is end-to-end delivery across requirements, architecture, C#/.NET foundations, Nuxt/Vue/TypeScript, Python, SQL, testing and supportability.'),
+  paragraph('Senior software engineer who builds reliable systems around real business operations. Architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement. Delivers end to end across requirements, architecture, C#/.NET, Nuxt/Vue/TypeScript, Python, SQL, testing and supportability.'),
 
   section('Core Skills'),
-  textParagraph('Enterprise: ERP architecture · MES / Industry 4.0 · workflow design · system integration · requirements · technical leadership'),
-  textParagraph('Engineering: C# · .NET · ASP.NET Core · Entity Framework · Python · TypeScript · JavaScript · REST APIs · FastAPI · Node.js · TDD · CI/CD · Docker'),
-  textParagraph('Data and web: SQL Server · MariaDB/MySQL · PostgreSQL · SQLite · Nuxt 3 · Vue 3 · Vuetify · Prisma · Pandas · Scikit-Learn · ChromaDB'),
+  paragraph('Enterprise: ERP architecture · MES / Industry 4.0 · workflow design · system integration · requirements · technical leadership'),
+  paragraph('Engineering: C# · .NET · ASP.NET Core · Entity Framework · Python · TypeScript · JavaScript · REST APIs · FastAPI · Node.js · TDD · CI/CD · Docker'),
+  paragraph('Data and web: SQL Server · MariaDB/MySQL · PostgreSQL · SQLite · Nuxt 3 · Vue 3 · Vuetify · Prisma · Pandas · Scikit-Learn · ChromaDB'),
 
   section('Professional Experience'),
-  ...role('Senior Software Engineer / Head of Software', '2024–Aug 2026', 'GlobalIoT Sdn Bhd', [
+  ...role('Senior Software Engineer / Head of Software', '2024–Present', 'GlobalIoT Sdn Bhd', [
     'Architected and built the core ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.',
     'Designed the system around operational continuity, data integrity and support after release.',
     'Led engineers and established code review, CI/CD, development standards, QA, support and mentoring practices.',
@@ -109,13 +108,13 @@ const children = [
   bullet('Workflow automation: practical dashboards, APIs and internal tools designed around real operating processes.'),
 
   section('Education'),
-  textParagraph('UniKL MIIT — B.Comp (Hons), Entrepreneurial Management · CGPA 3.30 · Dean\'s List 2x'),
-  textParagraph('Yonsei University exchange, South Korea · Best Final Year Project, 2012'),
+  paragraph('UniKL MIIT — B.Comp (Hons), Entrepreneurial Management · CGPA 3.30 · Dean\'s List 2x'),
+  paragraph('Yonsei University exchange, South Korea · Best Final Year Project, 2012'),
   new Paragraph({ children: [new TextRun({ text: 'References available on request. · FIRDAUS BUILDS', font: 'Arial', color: GRAY, size: 15 })], spacing: { before: 80 } }),
 ];
 
 const document = new Document({
-  numbering: { config: bullets.config },
+  numbering,
   styles: { default: { document: { run: { font: 'Arial', size: 17 } } } },
   sections: [{
     properties: { page: { margin: { top: 680, bottom: 680, left: 800, right: 800 } } },
@@ -130,5 +129,8 @@ Packer.toBuffer(document).then((buffer) => {
     path.join(root, 'Mohamad_Firdaus_Resume_ATS_2026.docx'),
   ];
   outputs.forEach((output) => fs.writeFileSync(output, buffer));
-  console.log(`Wrote ${outputs.length} DOCX files (${buffer.length} bytes each)`);
+  process.stdout.write(`Wrote ${outputs.length} DOCX files (${buffer.length} bytes each)\n`);
+}).catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
 });
