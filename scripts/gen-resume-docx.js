@@ -67,19 +67,24 @@ function role(title, period, company, items) {
 
 const children = [
   new Paragraph({ children: [new TextRun({ text: 'Mohamad Firdaus', font: 'Arial', bold: true, size: 36, color: '111827' })], spacing: { after: 25 } }),
-  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Business Systems | C#/.NET, TypeScript, Python', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
+  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Automation Software | C#/.NET, TypeScript, Python', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
   new Paragraph({ children: [new TextRun({ text: 'Balik Pulau, Penang · 014-3043514 · fdfrontdev@gmail.com · linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 · github.com/fdfrontdev · fdfrontdev.github.io/profile/', font: 'Arial', color: GRAY, size: 15 })], spacing: { after: 100 } }),
 
   section('Professional Summary'),
-  paragraph('Senior software engineer who builds reliable systems around real business operations. Architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement. Delivers end to end across requirements, architecture, C#/.NET, Nuxt/Vue/TypeScript, Python, SQL, testing and supportability.'),
+  paragraph('Senior software engineer and full-stack engineer who builds reliable systems around real business operations. Currently delivers manufacturing and automation-domain software across MES, WMS and ERP workflows. Previously architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.'),
 
   section('Core Skills'),
-  paragraph('Enterprise: ERP architecture · MES / Industry 4.0 · workflow design · system integration · requirements · technical leadership'),
+  paragraph('Enterprise: ERP architecture · MES / Industry 4.0 · manufacturing workflows · automation-domain software · system integration · requirements · technical leadership'),
   paragraph('Engineering: C# · .NET · ASP.NET Core · Entity Framework · Python · TypeScript · JavaScript · REST APIs · FastAPI · Node.js · TDD · CI/CD · Docker'),
   paragraph('Data and web: SQL Server · MariaDB/MySQL · PostgreSQL · SQLite · Nuxt 3 · Vue 3 · Vuetify · Prisma · Pandas · Scikit-Learn · ChromaDB'),
 
   section('Professional Experience'),
-  ...role('Senior Software Engineer / Head of Software', '2024–Present', 'GlobalIoT Sdn Bhd', [
+  ...role('Full-Stack Engineer (Robotics & Automation Domain)', 'Oct 2026–Present', 'NanoGrind Technologies Sdn Bhd', [
+    'Build full-stack software for manufacturing and automation-domain operations across MES, WMS and ERP workflows.',
+    'Develop backend APIs and web interfaces for production planning, scheduling, traceability, inventory, quality and reporting.',
+    'Contribute to architecture, testing, CI/CD, deployment, technical documentation and operational support.',
+  ]),
+  ...role('Senior Software Engineer', '2024–Jul 2026', 'GlobalIoT Sdn Bhd', [
     'Architected and built the core ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.',
     'Designed the system around operational continuity, data integrity and support after release.',
     'Led engineers and established code review, CI/CD, development standards, QA, support and mentoring practices.',
