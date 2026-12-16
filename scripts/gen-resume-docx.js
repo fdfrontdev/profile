@@ -67,11 +67,11 @@ function role(title, period, company, items) {
 
 const children = [
   new Paragraph({ children: [new TextRun({ text: 'Mohamad Firdaus', font: 'Arial', bold: true, size: 36, color: '111827' })], spacing: { after: 25 } }),
-  new Paragraph({ children: [new TextRun({ text: 'Senior Software Engineer | ERP/MES & Automation Software | C#/.NET, TypeScript, Python', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
+  new Paragraph({ children: [new TextRun({ text: 'Full-Stack Engineer (Robotics & Automation) | ERP/MES & Manufacturing Systems | C#/.NET, TypeScript, Python', font: 'Arial', bold: true, color: GREEN, size: 20 })], spacing: { after: 25 } }),
   new Paragraph({ children: [new TextRun({ text: 'Balik Pulau, Penang · 014-3043514 · fdfrontdev@gmail.com · linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 · github.com/fdfrontdev · fdfrontdev.github.io/profile/', font: 'Arial', color: GRAY, size: 15 })], spacing: { after: 100 } }),
 
   section('Professional Summary'),
-  paragraph('Senior software engineer and full-stack engineer who builds reliable systems around real business operations. Currently delivers manufacturing and automation-domain software across MES, WMS and ERP workflows. Previously architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.'),
+  paragraph('Full-stack engineer who builds reliable systems around real business operations. Currently a Full-Stack Engineer (Robotics & Automation Domain) at NanoGrind Technologies, delivering manufacturing and automation-domain software across MES, WMS and ERP workflows. Previously Senior Software Engineer at GlobalIoT, architecting and building a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.'),
 
   section('Core Skills'),
   paragraph('Enterprise: ERP architecture · MES / Industry 4.0 · manufacturing workflows · automation-domain software · system integration · requirements · technical leadership'),

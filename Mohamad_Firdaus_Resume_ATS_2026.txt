@@ -1,9 +1,9 @@
 Mohamad Firdaus
-Senior Software Engineer | ERP/MES & Automation Software | C#/.NET, TypeScript, Python
+Full-Stack Engineer (Robotics & Automation) | ERP/MES & Manufacturing Systems | C#/.NET, TypeScript, Python
 Balik Pulau, Penang | 014-3043514 | fdfrontdev@gmail.com | linkedin.com/in/mohamad-firdaus-mohamad-fauzi-310672294 | github.com/fdfrontdev | fdfrontdev.github.io/profile/
 
 PROFESSIONAL SUMMARY
-Senior software engineer and full-stack engineer who builds reliable systems around real business operations. Currently delivers manufacturing and automation-domain software across MES, WMS and ERP workflows. Previously architected and built a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.
+Full-stack engineer who builds reliable systems around real business operations. Currently a Full-Stack Engineer (Robotics & Automation Domain) at NanoGrind Technologies, delivering manufacturing and automation-domain software across MES, WMS and ERP workflows. Previously Senior Software Engineer at GlobalIoT, architecting and building a production ERP replacing SAP/Navision for refinery operations across manufacturing execution, supply chain, finance, HR and procurement.
 
 CORE SKILLS
 Enterprise: ERP architecture | MES / Industry 4.0 | manufacturing workflows | automation-domain software | system integration | requirements | technical leadership
